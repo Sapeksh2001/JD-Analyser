@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.pyc
+
+# Local config containing API keys
+config.py
+
+# PDFs and test data
+*.pdf
+*.md
+*.html
+
+# Logs and environment files
+.env
